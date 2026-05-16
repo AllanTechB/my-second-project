@@ -1,0 +1,92 @@
+<! DOCTYPE html>
+<html>
+	<head>
+		<title>Allan Electronics</title>
+		<style>
+			body{
+				font-family:arial;
+				background-color: lightgreen;
+			}
+			header{
+				background-color: cyan;
+				color: purple;
+				text-align: center;
+				padding: 15px;
+				font-size: 60px;
+			}
+			.products{
+				display: flex;
+				gap:40px;
+				flex-wrap: wrap;
+				padding: 30px;
+				text-align: center;
+				border-radius: 10px;
+				widith:220px;
+			    animation: fadeinup 3s ease-out;
+		}
+			@keyframes fadeinup{
+
+			from{
+				opacity:0 ;
+				transform: translate(30px);
+			}
+			to{
+				opacity: 1;
+				transform: translate(0);
+			}
+		}
+
+
+		</style>>
+    </head>
+<body>
+<header><h2>Our prestine products</h2></header>
+<section id="products" class="products">
+			<div class ="product">
+				<img src="images/smartphone.jpg" alt="Smartphone">
+				<h3>Smart phone</h3>
+				<p>UGX 800,000</p><br><br>
+			</div>
+			<div class="product">
+				<img src="images/laptop.jpg" alt="laptop">
+				<h3>Laptop</h3>
+				<p>UGX 2,500,000</p><br><br>
+			</div>
+			<div class="product">
+				<img src="images/blender.jpg" alt="televion">
+				<h3>blender</h3>
+				<p>UGX180,000</p><br><br>
+			</div>
+			<div class="product">
+					<img src="images/pacolator.jpg" alt="pacolator">
+					<h3>pacolator</h3>
+					<p>UGX2,5000</p><br><br>
+			</div>
+			<div class="product">
+					<img src="images/speaker.jpg" alt="speaker">
+					<h3>speaker<h3>
+					<p>UGX80,000</p><br><br>
+			</div>
+			<div class="product">
+					<img src="images/beats.jpg" alt="beats">
+					<h3>beats</h3>
+					<p>UGX3,5000</p><br><br>
+			</div>
+			<div class="product">
+					<img src="images/ear-pods.jpg" alt="ear pods">
+					<h3>ear pods<h3>
+					<p>UGX30,000</p><br><br>
+			</div>
+			<div class="product">
+					<img src="images/digital-camera.jpg" alt="digital camera">
+					<h3>digital camera</h3>
+					<p>UGX1,000,000</p><br><br>
+			</div>
+			<div class="product">
+				<video width="80%" controls>
+					<source src="video.mp4" type="video/mp4">
+					</video>
+			</div>
+</section>
+</body>
+</html>		
